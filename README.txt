@@ -1,7 +1,7 @@
 BÀI TẬP ASP.NET CORE MVC - PRODUCT
 
 Project: MyAppMVC
-Target: .NET 8
+Target: .NET 10
 
 Chức năng:
 1. ProductController.
