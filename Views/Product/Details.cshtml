@@ -1,0 +1,35 @@
+@model Product
+
+@{
+    ViewData["Title"] = "Chi tiết sản phẩm";
+}
+
+<div class="container">
+    <h1>Chi tiết sản phẩm</h1>
+
+    <div class="detail-box">
+        <div class="detail-image">
+            <img src="~/images/@Model.Image" alt="@Model.Name" />
+        </div>
+
+        <div class="detail-info">
+            <h2>Sản phẩm: @Model.Name</h2>
+
+            <p class="detail-price">
+                <del>Giá gốc: @Model.Price.ToString("N0") VNĐ</del>
+                <strong>Giá mới: @Model.SalePrice.ToString("N0") VNĐ</strong>
+            </p>
+
+            <h3>Mô tả:</h3>
+            <p>@Model.Description</p>
+
+            <h3>Trạng thái: <span class="status">@Model.Status</span></h3>
+
+            <h3>Ngày đăng: @Model.CreatedAt.ToString("dd/MM/yyyy HH:mm:ss")</h3>
+
+            <hr />
+
+            <a class="back-btn" href="/san-pham">Về danh sách</a>
+        </div>
+    </div>
+</div>
